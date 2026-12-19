@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #e8f0f8;
+        text-align: center;
+        padding: 50px;
+    }
+
+    .container {
+        background-color: white;
+        width: 350px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+
+    h2 {
+        color: #333;
+    }
+
+    input {
+        width: 90%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        width: 98%;
+        padding: 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #0056b3;
+    }
+
+    a {
+        color: #007bff;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Create Account</h2>
+
+    <form action="RegisterServlet" method="post">
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Username"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter Password (minimum 5 characters)"
+               minlength="5"
+               required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p>Already have an account?</p>
+
+    <a href="login.html">Login Here</a>
+
+</div>
+
+</body>
+</html>

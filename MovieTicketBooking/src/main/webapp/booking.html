@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Ticket Booking</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #17202a;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .booking-box {
+            background-color: white;
+            width: 420px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #c0392b;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background-color: #c0392b;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #922b21;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="booking-box">
+
+    <h2>Movie Ticket Booking</h2>
+
+    <form action="BookingServlet" method="post">
+
+        <label>Customer Name</label>
+        <input type="text" name="customerName" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" name="mobileNumber"
+               pattern="[0-9]{10}" required>
+
+        <label>Movie Name</label>
+        <select name="movieId" required>
+            <option value="">Select Movie</option>
+            <option value="1">Avengers</option>
+            <option value="2">Jawan</option>
+            <option value="3">Pushpa 2</option>
+            <option value="4">Inception</option>
+            <option value="5">Interstellar</option>
+        </select>
+
+        <label>Show Date</label>
+        <input type="date" name="showDate" required>
+
+        <label>Show Time</label>
+        <select name="showTime" required>
+            <option value="">Select Show Time</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="7:00 PM">7:00 PM</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <input type="number" name="numberOfTickets"
+               min="1" max="10" required>
+
+        <label>Seat Category</label>
+        <select name="seatCategory" required>
+            <option value="">Select Seat Category</option>
+            <option value="Silver">Silver</option>
+            <option value="Gold">Gold</option>
+            <option value="Platinum">Platinum</option>
+        </select>
+
+        <button type="submit">Book Tickets</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
